@@ -11,7 +11,7 @@ A simple and responsive **Calculator Application** built using **HTML, CSS, and 
 - Responsive design for all screen sizes
 
 ## 🚀 Live Demo
-https://YOUR-USERNAME.github.io/calculator-app/
+https://nitish19work-ctrl.github.io/calculator-app/
 
 ## 🛠 Tech Stack
 - HTML
@@ -26,3 +26,4 @@ https://YOUR-USERNAME.github.io/calculator-app/
 
 ## 👨‍💻 Author
 Made with ❤️ by Nitish Pal
+
